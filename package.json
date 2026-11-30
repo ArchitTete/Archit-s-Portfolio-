@@ -1,0 +1,16 @@
+{
+  "name": "archit-portfolio-scroll-animation",
+  "version": "1.0.0",
+  "description": "Smooth scroll-based frame animation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "canvas",
+    "scroll-animation",
+    "frames"
+  ],
+  "author": "",
+  "license": "ISC"
+}

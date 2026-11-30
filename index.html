@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archit Tete — Data Analyst & AI/ML Engineer</title>
+  <!-- Google Fonts: Bebas Neue, Plus Jakarta Sans, Caveat for signatures & script accents -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Minimal Preloader -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <div class="loader-text">Loading Experience</div>
+      <div id="loader-progress" class="loader-progress">0%</div>
+      <div class="loader-bar-bg">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background Canvas Container for Frame Animation -->
+  <div class="canvas-wrapper">
+    <canvas id="scroll-canvas"></canvas>
+    <!-- Vignette and subtle ambient glow over canvas -->
+    <div class="canvas-vignette"></div>
+  </div>
+
+  <!-- Hero Scroll Track: provides the scroll distance to scrub through the 94 frames -->
+  <div class="hero-scroll-track" id="hero-track">
+    <div class="hero-sticky-container">
+      
+      <!-- Top Navigation Bar -->
+      <header class="top-nav">
+        <div class="nav-left">
+          <div class="role-tags">
+            <span class="role-tag">DATA ANALYST</span>
+            <span class="role-tag">AI/ML ENGINEER</span>
+          </div>
+          <div class="nav-social-buttons">
+            <a href="https://github.com/ArchitTete" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="GitHub Profile" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/archit-tete-ba7275299/" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="LinkedIn Profile" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        <div class="nav-right">
+          <span class="freelance-status">OPEN FOR OPPORTUNITIES</span>
+          <span class="status-sparkle">✦</span>
+        </div>
+      </header>
+
+      <!-- Giant Red Condensed Background Typography -->
+      <div class="giant-portfolio-text" aria-hidden="true">
+        <span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span>
+      </div>
+
+      <!-- Hero Overlay Content Grid -->
+      <div class="hero-content">
+        <!-- Left Hero Column -->
+        <div class="hero-left">
+          <div class="script-greeting">Hello, I'm</div>
+          <h1 class="hero-title">
+            <span class="first-name">ARCHIT</span>
+            <span class="last-name">TETE</span>
+          </h1>
+          <div class="hero-subtitle">DATA ANALYST & AI/ML ENGINEER</div>
+          <p class="hero-bio">
+            Aspiring Data Analyst and AI/ML Engineer experienced in building multi-agent research systems, predictive machine learning pipelines, and automated full-stack platforms for real-world impact.
+          </p>
+          <div class="worldwide-pill">
+            <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span>NAGPUR, INDIA | AVAILABLE WORLDWIDE</span>
+          </div>
+        </div>
+
+        <!-- Right Hero Column -->
+        <div class="hero-right">
+          <div class="hero-quote-badge">
+            <span class="quote-sparkle">✦</span>
+            <p>Building intelligent, data-driven solutions for real-world problems.</p>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">HACKATHON<br>HONORS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">AI & ML<br>PROJECTS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2027</span>
+              <span class="stat-label">B.TECH CSE<br>(DATA SCIENCE)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Hint -->
+      <div id="scroll-hint" class="scroll-hint">
+        <div class="mouse-icon">
+          <div class="wheel"></div>
+        </div>
+        <span>Scroll to explore</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main Content Flow (Selected Projects, Education, Work Process, Contact) -->
+  <main class="main-content" id="main-content">
+
+    <!-- SELECTED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="section-header">
+        <h2 class="section-title">SELECTED PROJECTS</h2>
+        <div class="header-line"></div>
+        <a href="https://github.com/ArchitTete" target="_blank" rel="noopener noreferrer" class="view-all-btn">
+          <span>VIEW ALL PROJECTS</span>
+          <span class="arrow-icon">→</span>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Multi-Step AI Research Assistant Agent -->
+        <a href="https://github.com/ArchitTete/Research-Assistant-Agent" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="project-img-wrapper">
+            <img src="assets/project-ai-researcher.jpg" alt="Multi-Step AI Research Assistant Agent" loading="lazy" />
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-info">
+            <span class="project-num">01</span>
+            <div class="project-names">
+              <h3 class="project-name">AI RESEARCH ASSISTANT</h3>
+              <p class="project-type">LANGGRAPH MULTI-AGENT WORKFLOW</p>
+            </div>
+            <span class="project-link-arrow">→</span>
+          </div>
+        </a>
+
+        <!-- Project 2: Credit Risk Modeling -->
+        <a href="https://github.com/ArchitTete/Internship/blob/main/Credit_Risk_Modeling.ipynb" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="project-img-wrapper">
+            <img src="assets/project-credit-risk.jpg" alt="Credit Risk Modeling" loading="lazy" />
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-info">
+            <span class="project-num">02</span>
+            <div class="project-names">
+              <h3 class="project-name">CREDIT RISK MODELING</h3>
+              <p class="project-type">ML PIPELINE, SMOTE & SHAP</p>
+            </div>
+            <span class="project-link-arrow">→</span>
+          </div>
+        </a>
+
+        <!-- Project 3: SIGP ERP Platform -->
+        <a href="https://github.com/ArchitTete" target="_blank" rel="noopener noreferrer" class="project-card" title="Repository coming soon">
+          <div class="project-img-wrapper">
+            <img src="assets/project-sigp.jpg" alt="SIGP Student Incentive & Grade Profile" loading="lazy" />
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-info">
+            <span class="project-num">03</span>
+            <div class="project-names">
+              <h3 class="project-name">SIGP ERP PLATFORM</h3>
+              <p class="project-type">FULL-STACK AUTOMATION PLATFORM</p>
+            </div>
+            <span class="project-link-arrow">→</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- THREE-COLUMN ROW: EDUCATION & SKILLS | WORK PROCESS | QUOTE CARD -->
+    <section class="section three-col-section">
+      <div class="three-col-grid">
+        
+        <!-- Column 1: Education & Skills -->
+        <div class="col-block education-skills-col">
+          <h2 class="sub-section-title">EDUCATION & SKILLS</h2>
+          
+          <!-- Education Subsection -->
+          <div class="edu-section">
+            <span class="col-label">EDUCATION & EXPERIENCE</span>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-main">
+                  <h4 class="edu-degree">B.Tech in Computer Science (Data Science)</h4>
+                  <span class="edu-school">St. Vincent Pallotti College of Eng. & Tech.</span>
+                </div>
+                <span class="edu-year">2023 – 2027</span>
+              </div>
+              <div class="edu-item">
+                <div class="edu-main">
+                  <h4 class="edu-degree">Data Analytics Intern</h4>
+                  <span class="edu-school">CODEC Technologies (ML & Credit Risk)</span>
+                </div>
+                <span class="edu-year">2026</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills Subsection -->
+          <div class="skills-section">
+            <span class="col-label">SKILLS</span>
+            <div class="skills-grid">
+              <span class="skill-tag">PYTHON</span>
+              <span class="skill-tag">MACHINE LEARNING</span>
+              <span class="skill-tag">DEEP LEARNING</span>
+              <span class="skill-tag">LANGGRAPH</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">FASTAPI</span>
+              <span class="skill-tag">SCIKIT-LEARN</span>
+              <span class="skill-tag">TENSORFLOW</span>
+              <span class="skill-tag">PANDAS & NUMPY</span>
+              <span class="skill-tag">DOCKER</span>
+              <span class="skill-tag">MLFLOW</span>
+              <span class="skill-tag">POWER BI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Work Process Timeline -->
+        <div class="col-block work-process-col">
+          <h2 class="sub-section-title">WORK PROCESS</h2>
+          
+          <div class="process-timeline">
+            <!-- Step 1 -->
+            <div class="process-step">
+              <span class="step-num">01</span>
+              <div class="step-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </div>
+              <div class="step-content">
+                <h4 class="step-name">EXPLORE & EDA</h4>
+                <p class="step-desc">Understanding requirements, exploratory data analysis, and pattern discovery.</p>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="process-step">
+              <span class="step-num">02</span>
+              <div class="step-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="2" x2="12" y2="6"></line>
+                  <line x1="12" y1="18" x2="12" y2="22"></line>
+                  <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line>
+                  <line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line>
+                  <line x1="2" y1="12" x2="6" y2="12"></line>
+                  <line x1="18" y1="12" x2="22" y2="12"></line>
+                  <line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line>
+                  <line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line>
+                </svg>
+              </div>
+              <div class="step-content">
+                <h4 class="step-name">FEATURE ENG</h4>
+                <p class="step-desc">Data preprocessing, feature transformation, and handling imbalance with SMOTE.</p>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="process-step">
+              <span class="step-num">03</span>
+              <div class="step-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </div>
+              <div class="step-content">
+                <h4 class="step-name">MODELING</h4>
+                <p class="step-desc">Training Random Forest, XGBoost, and deep architectures with tuning.</p>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="process-step">
+              <span class="step-num">04</span>
+              <div class="step-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="step-content">
+                <h4 class="step-name">EVALUATE & SHAP</h4>
+                <p class="step-desc">Benchmarking ROC-AUC & F1 metrics with SHAP for model explainability.</p>
+              </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="process-step">
+              <span class="step-num">05</span>
+              <div class="step-node">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </div>
+              <div class="step-content">
+                <h4 class="step-name">DEPLOY & SCALE</h4>
+                <p class="step-desc">Containerizing with Docker, serving FastAPI endpoints, and telemetry tracking.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 3: Red Quote Card -->
+        <div class="col-block quote-card-col">
+          <div class="quote-card-inner">
+            <div class="quote-giant-mark">“</div>
+            <p class="quote-text">Building intelligent, data-driven solutions that transform raw data into real-world impact.</p>
+            <div class="signature-block">
+              <span class="handwritten-signature">Archit Tete</span>
+            </div>
+            <div class="quote-footer">
+              <span class="quote-footer-text">LET'S BUILD SOMETHING GREAT TOGETHER.</span>
+              <span class="quote-footer-sparkle">✦</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER: LET'S WORK TOGETHER -->
+    <footer class="section footer-section" id="contact">
+      <div class="footer-grid">
+        
+        <!-- Left: Call to Action -->
+        <div class="footer-left">
+          <h2 class="footer-title">
+            LET'S WORK<br>TOGETHER
+            <span class="footer-sparkle">✦</span>
+          </h2>
+          <p class="footer-desc">
+            I'm currently open for AI/ML engineering roles, data science opportunities, and innovative collaborations. Let's create intelligent solutions that drive results.
+          </p>
+          <a href="mailto:archittete23@gmail.com" class="freelance-btn">
+            <span class="btn-arrow-circle">→</span>
+            <span>GET IN TOUCH</span>
+          </a>
+        </div>
+
+        <!-- Middle: Contact Details -->
+        <div class="footer-middle">
+          <ul class="contact-list">
+            <li class="contact-item">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <a href="mailto:archittete23@gmail.com" class="contact-link">archittete23@gmail.com</a>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </span>
+              <a href="https://github.com/ArchitTete" target="_blank" rel="noopener" class="contact-link">github.com/ArchitTete</a>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <a href="https://www.linkedin.com/in/archit-tete-ba7275299/" target="_blank" rel="noopener" class="contact-link">linkedin.com/in/archit-tete</a>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <a href="tel:8379982355" class="contact-link">+91 83799 82355</a>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <span class="contact-text">Nagpur, Maharashtra, India</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right: Laptop & Workspace Mockup -->
+        <div class="footer-right">
+          <div class="mockup-container">
+            <img src="assets/laptop-mockup.png" alt="Workspace with laptop displaying portfolio and coffee mug" class="laptop-mockup-img" loading="lazy" />
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

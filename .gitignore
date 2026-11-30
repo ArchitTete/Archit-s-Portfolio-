@@ -1,0 +1,13 @@
+# Ignore heavy archive
+*.zip
+frames_24fps_1080p_png.zip
+
+# Node
+node_modules/
+npm-debug.log*
+
+# System
+.DS_Store
+Thumbs.db
+*.tmp
+*.tmp.png
